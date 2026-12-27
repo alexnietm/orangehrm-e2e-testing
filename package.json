@@ -12,7 +12,7 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "cypress": "^15.14.2"
+    "cypress": "^15.21.2"
   },
   "dependencies": {
     "cypress-mochawesome-reporter": "^4.0.2",
